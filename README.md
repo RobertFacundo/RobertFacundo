@@ -1,6 +1,6 @@
 # Hi there 👋, I'm Facundo Robert!
 
-## Frontend Developer | React · Next.js · TypeScript
+## Frontend Developer | React · Next.js · Shopify · TypeScript
 
 I'm a frontend-focused developer passionate about building modern, responsive, and visually polished web experiences.
 
